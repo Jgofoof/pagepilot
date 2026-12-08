@@ -1,0 +1,6 @@
+data/
+logs/
+.buildozer/
+bin/
+__pycache__/
+*.pyc
